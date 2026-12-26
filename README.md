@@ -1,4 +1,4 @@
-# Folio 1.3.7 · Uscorp Tech
+# Folio 1.3.8 · Uscorp Tech
 
 Windows 10–11 x64, gratuito proprietario. Quattro app indipendenti e un gestore unico, senza account obbligatorio per i documenti.
 
@@ -8,7 +8,7 @@ Windows 10–11 x64, gratuito proprietario. Quattro app indipendenti e un gestor
 
 | App | Download |
 | --- | --- |
-| Folio | [Scarica 1.3.7](https://github.com/uscorptech/Folio-Releases/releases/download/v1.3.7/Uscorp-Folio-Setup-1.3.7.exe) |
+| Folio | [Scarica 1.3.8](https://github.com/uscorptech/Folio-Releases/releases/download/v1.3.8/Uscorp-Folio-Setup-1.3.8.exe) |
 
 Interfaccia con comandi finestra integrati, ribbon adattivo e SOFI dentro l'area di lavoro. Write aggiunge due righelli, Cells dimensioni delle righe/colonne e adattamento al doppio clic, Slides un tema classico e note, Folio font CJK. Avanzato apre una copia in un editor LibreOffice dedicato, incluso nell'installer.
 
